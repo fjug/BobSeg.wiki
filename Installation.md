@@ -66,7 +66,7 @@ Trouble shooting:
       * Open a terminal.
       * `brew tap homebrew/versions`
       * `brew install gcc49`
-      * wait... then redo `pip install git+https://github.com/maweigert/spimagine@develop`.
+      * wait... go for lunch... continue waiting... then redo `pip install git+https://github.com/maweigert/spimagine@develop`.
 
 At that point you are done!
 Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
