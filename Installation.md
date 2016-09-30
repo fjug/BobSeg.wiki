@@ -9,21 +9,29 @@ Currently we only tested BobSeg on Mac computers. Please let us know in case you
 
 ## Step by step installation
 This is a complete list of steps that should, given a freshly installed Mac, lead to a full installation of BobSeg and all its dependencies. If you computer already meets some requirements you might jump over corresponding sections.
+_Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/#snow-leopard) with more images that might guide you better through this mess.
 
-### Step 1 - Install homebrew (ore you macports if this is what you are using already)
-* install homebrew as described [here](http://brew.sh/index.html).
-* this installation happens in a terminal window (app: `Terminal`)
-* at the very end it might tell you `Install Xcode: https://developer.apple.com/xcode` -- if it does not you have Xcode installed already and should consider yourself lucky at this point...
-
-### Step 2 - Install Xcode
+### Step 1 - Install Xcode
 * go [here](https://developer.apple.com/xcode) and click on the `Downlaod` button.
    * this might include creating an Apple Id.
 * In case you do not run the latest Os X, you might be in trouble. Google for a way to install Xcode on your system.
    * Figure out your Os X version by clicking on the apple symbol in the menu bar and select `About this mac...`.
-   * Often [this page](https://developer.apple.com/download/more/?q=xcode) might be what you are looking for.
+   * Usually [this page](https://developer.apple.com/download/more/?q=xcode) is what you are looking for.
+   * Download the version of Xcode you need (google), downlaod and install it.
+      * Depending on how old your Os X is you might also need to install the `Command Line Tools` which you'll find on the same page. Also here: downlaod + install.
    * At some point you are don installing Xcode -- don't stop believing! ;)
 
-### Step 3 - Install 
+### Step 2 - Install homebrew (ore you macports if this is what you are using already)
+* install homebrew as described [here](http://brew.sh/index.html).
+* this installation happens in a terminal window (app: `Terminal`)
+   * open terminal.
+   * paste `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` and hit enter
+
+### Step 3 - Install git (via homebrew)
+   * Now that we installed Xcode (and the command line tools) `homebrew` can compile and install tons of stuff for us.
+   * One of these things is a command line version of git. ([What is git?](https://en.wikipedia.org/wiki/Git)).
+   * Open a terminal.
+   * type `brew install git`
 
 ### Step 3 - Install python and friends (using the EPD Canopy distribution for convenience)
 _Note:_ there is NO reason to use Canopy instead of python installed via brew or macports (or in any other way). In case you are not already to committed to another way of getting python I simply think Canopy removes some headaches you would otherwise most likely have... (Canopy is free for academic use!)
@@ -34,10 +42,14 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 * download Canopy from [here](https://store.enthought.com/downloads/#default).
 * open the downloaded dmg and follow the installation instructions.
 * start `Canopy.app` from within your `Applications` folder.
-* remember the Canopy environment directory you set (or just remember the default he suggests) 
+* remember the Canopy environment directory you set (or just remember the default he suggests)
+* after installation is complete Canopy will ask you: `Do you want to make Canopy your default Python environment?`.
+   * Yes is recommended (by Canopy and me)
+   * If you are a python geek and know what consequences it has to say 'no' here -- go ahead!  
 
 **Install needed python packages from within Canopy:** 
-* muh
+* If you start `Canopy` at least one window pops open. One of them contains a couple of buttons, one of which reads 'Package Manager'. Click on it!
+* 
 
 **Install spimagine**
 
