@@ -68,6 +68,7 @@ Trouble shooting:
       * `brew tap homebrew/versions`
       * `brew install --with-clang llvm`
       * wait... go for lunch... continue waiting... then redo `pip install git+https://github.com/maweigert/spimagine@develop`.
+      * On Os X 10.6.4 also this did not work any more. In case this (or even older) is what you have you should update your Os X version.
 
 At that point you are done!
 Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
