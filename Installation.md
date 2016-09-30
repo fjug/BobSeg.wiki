@@ -44,7 +44,7 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 * download Canopy from [here](https://store.enthought.com/downloads/#default).
 * open the downloaded dmg and follow the installation instructions.
 * start `Canopy.app` from within your `Applications` folder.
-* remember the Canopy environment directory you set (or just remember the default he suggests)
+* remember the Canopy environment directory you set (the suggested default should be just fine and usually is something like `/Users/goldsteinlab/Library/Enthought/Canopy_64bit/`)
 * after installation is complete Canopy will ask you: `Do you want to make Canopy your default Python environment?`.
    * Yes is recommended (by Canopy and me)
    * If you are a python geek and know what consequences it has to say 'no' here -- go ahead!  
