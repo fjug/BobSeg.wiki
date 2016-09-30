@@ -20,7 +20,8 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
    * Download the version of Xcode you need (google), downlaod and install it.
       * Depending on how old your Os X is you are likely to need to install the `Command Line Tools` which you'll find on the same page. Also downlaod + install them.
    * At some point you are don installing Xcode -- don't stop believing! ;)
-   * To finish the installation start the app `Xcode`. After it started you can close it again and forget about it.
+   * To finish the installation start the app `Xcode`. After it started you can close it again.
+   * Last thing to do in a terminal: `sudo gcc --version` -- you will have to type in your password and accept a license agreement.
 
 ## Step 2 - Install git
    * there are a million ways to do this. Maybe the easiest is to install git from [here](https://sourceforge.net/projects/git-osx-installer/files/).
