@@ -26,7 +26,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
    * if your Mac tells you you cannot install from unknown developer: go to System Preferences - Security & Privacy - and select 'Anywhere'.
 
 ### Step 3 (optional) - Install homebrew (or use `macports` if this is what you are using already)
-* install homebrew as described [here](http://brew.sh/index.html).
+* install homebrew as described below (or alternatively [here](http://brew.sh/index.html)).
 * this installation happens in a terminal window (app: `Terminal`)
    * open terminal.
    * paste `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` and hit enter
