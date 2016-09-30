@@ -23,6 +23,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
 
 ### Step 2 - Install git
    * there are a million ways to do this. Maybe the easiest is to install git from [here](https://sourceforge.net/projects/git-osx-installer/files/).
+   * if your Mac tells you you cannot install from unknown developer: go to System Preferences - Security & Privacy - and select 'Anywhere'.
 
 ### Step 3 (optional) - Install homebrew (or use `macports` if this is what you are using already)
 * install homebrew as described [here](http://brew.sh/index.html).
