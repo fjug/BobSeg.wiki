@@ -21,19 +21,18 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
       * Depending on how old your Os X is you might also need to install the `Command Line Tools` which you'll find on the same page. Also here: downlaod + install.
    * At some point you are don installing Xcode -- don't stop believing! ;)
 
-### Step 2 - Install homebrew (ore you macports if this is what you are using already)
+### Step 3 - Install git
+      * there are a million ways to do this. Maybe the easiest is to install git from [here](https://sourceforge.net/projects/git-osx-installer/files/).
+
+### Step 3 (optional) - Install homebrew (or use `macports` if this is what you are using already)
 * install homebrew as described [here](http://brew.sh/index.html).
 * this installation happens in a terminal window (app: `Terminal`)
    * open terminal.
    * paste `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` and hit enter
    * follow instructions (default setting are good if you do not know it better).
    * as instructed, also run `brew update --force` at the very end to fish this step.
-
-### Step 3 - Install git (via homebrew)
-   * Now that we installed Xcode (and the command line tools) `homebrew` can compile and install tons of stuff for us.
-   * One of these things is a command line version of git. ([What is git?](https://en.wikipedia.org/wiki/Git)).
-   * Open a terminal.
-   * type `brew install git`
+   * Congratulation! You have now access to tons of useful stuff!
+      * Mostly because you can, install the latest version of git by executing `brew install git`.
 
 ### Step 3 - Install python and friends (using the EPD Canopy distribution for convenience)
 _Note:_ there is NO reason to use Canopy instead of python installed via brew or macports (or in any other way). In case you are not already to committed to another way of getting python I simply think Canopy removes some headaches you would otherwise most likely have... (Canopy is free for academic use!)
