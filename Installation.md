@@ -53,7 +53,7 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 * You will see that tons of packages are already installed. Some are missing. Look for them and click on 'Install'.
    * opencv (any 2.4.9 version will do)
    * pyqt
-   * skimage
+   * scikits-image
 
 **Install spimagine**
 Spimagine is a convenient and faaaast volume renderer for python. It also allows you to visualize 3d-rendered objects (given as meshes). BobSeg uses it to output results of the 3d(+t) pipelines.
