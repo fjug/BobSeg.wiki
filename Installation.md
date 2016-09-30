@@ -18,7 +18,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
    * Figure out your Os X version by clicking on the apple symbol in the menu bar and select `About this mac...`.
    * Usually [this page](https://developer.apple.com/download/more/?q=xcode) is what you are looking for.
    * Download the version of Xcode you need (google), downlaod and install it.
-      * Depending on how old your Os X is you might also need to install the `Command Line Tools` which you'll find on the same page. Also here: downlaod + install.
+      * Depending on how old your Os X is you are likely to need to install the `Command Line Tools` which you'll find on the same page. Also downlaod + install them.
    * At some point you are don installing Xcode -- don't stop believing! ;)
 
 ### Step 2 - Install git
