@@ -37,7 +37,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
 ### Step 3 - Install python and friends (using the EPD Canopy distribution for convenience)
 _Note:_ there is NO reason to use Canopy instead of python installed via brew or macports (or in any other way). In case you are not already to committed to another way of getting python I simply think Canopy removes some headaches you would otherwise most likely have... (Canopy is free for academic use!)
 
-**Install Canopy:** 
+**Install Canopy:**
 * go to [this page](https://store.enthought.com/accounts/login/?next=/licenses/academic/request/) and create an academic account.
 * go to your mails and click on the activation link Enthought sent you after you registered.
 * download Canopy from [here](https://store.enthought.com/downloads/#default).
