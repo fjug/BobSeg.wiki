@@ -1,3 +1,4 @@
 Welcome to the BobSeg wiki!
 
-[Installation instructions](installation)
+[Installation](installation)
+[Using it](manual)
