@@ -62,6 +62,9 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 **Tifffile**
 * open a terminal and execute `pip install tifffile`.
 
+**PyMaxflow**
+* open a terminal and execute `pip install pymaxflow`.
+
 ### Install spimagine
 Spimagine is a convenient and faaaast volume renderer for python. It also allows you to visualize 3d-rendered objects (given as meshes). BobSeg uses it to output results of the 3d(+t) pipelines.
 * Go to Martin Weigert's GibHub page for [spimagine](https://github.com/maweigert/spimagine).
