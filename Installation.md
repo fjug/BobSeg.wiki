@@ -1,8 +1,8 @@
 # System requirements:
-* homebrew (or macports)
 * Xcode
 * git
-* python 2.7 (and lots of package within)
+* homebrew (or macports)
+* python 2.7 (and lots of 3rd party python package)
 * spimagine
 
 Currently we only tested BobSeg on Mac computers. Please let us know in case you made it run on other OSes too! :)
