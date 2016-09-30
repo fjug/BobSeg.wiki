@@ -70,15 +70,9 @@ Spimagine is a convenient and faaaast volume renderer for python. It also allows
 * Go to Martin Weigert's GibHub page for [spimagine](https://github.com/maweigert/spimagine).
 * There are installation instructions on that page, but you might just do this:
    * Open a terminal.
-   * Past `pip install git+https://github.com/maweigert/spimagine@develop` and go for it!
+   * Cut and paste `pip install git+https://github.com/maweigert/gputools` and hit enter.
+   * Then cut and paste `pip install git+https://github.com/maweigert/spimagine@develop` and go for it!
       * This is the development branch of Spimagine that will give you the latest features.
-Trouble shooting:
-   * If you are on ancient systems (like Os X 10.6 (Snow Leopard) or such) you might get an error message while installing Spimagine. This is because Spimagine needs a C++ compiler that was released way after you system was. If updating your OS is not an option you can install a newer C++ compiler via homebrew:
-      * Open a terminal.
-      * `brew tap homebrew/versions`
-      * `brew install --with-clang llvm`
-      * wait... go for lunch... continue waiting... then redo `pip install git+https://github.com/maweigert/spimagine@develop`.
-      * On Os X 10.6.4 also this did not work any more. In case this (or even older) is what you have you should update your Os X version.
 
-At that point you are done!
+At that point you are **done!**
 Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
