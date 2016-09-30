@@ -66,7 +66,7 @@ Trouble shooting:
    * If you are on ancient systems (like Os X 10.6 (Snow Leopard) or such) you might get an error message while installing Spimagine. This is because Spimagine needs a C++ compiler that was released way after you system was. If updating your OS is not an option you can install a newer C++ compiler via homebrew:
       * Open a terminal.
       * `brew tap homebrew/versions`
-      * `brew install gcc49`
+      * `brew install --with-clang llvm`
       * wait... go for lunch... continue waiting... then redo `pip install git+https://github.com/maweigert/spimagine@develop`.
 
 At that point you are done!
