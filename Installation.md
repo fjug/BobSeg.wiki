@@ -21,8 +21,8 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
       * Depending on how old your Os X is you might also need to install the `Command Line Tools` which you'll find on the same page. Also here: downlaod + install.
    * At some point you are don installing Xcode -- don't stop believing! ;)
 
-### Step 3 - Install git
-      * there are a million ways to do this. Maybe the easiest is to install git from [here](https://sourceforge.net/projects/git-osx-installer/files/).
+### Step 2 - Install git
+   * there are a million ways to do this. Maybe the easiest is to install git from [here](https://sourceforge.net/projects/git-osx-installer/files/).
 
 ### Step 3 (optional) - Install homebrew (or use `macports` if this is what you are using already)
 * install homebrew as described [here](http://brew.sh/index.html).
