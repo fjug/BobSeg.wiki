@@ -27,6 +27,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
    * open terminal.
    * paste `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` and hit enter
    * follow instructions (default setting are good if you do not know it better).
+   * as instructed, also run `brew update --force` at the very end to fish this step.
 
 ### Step 3 - Install git (via homebrew)
    * Now that we installed Xcode (and the command line tools) `homebrew` can compile and install tons of stuff for us.
