@@ -26,6 +26,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
 * this installation happens in a terminal window (app: `Terminal`)
    * open terminal.
    * paste `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` and hit enter
+   * follow instructions (default setting are good if you do not know it better).
 
 ### Step 3 - Install git (via homebrew)
    * Now that we installed Xcode (and the command line tools) `homebrew` can compile and install tons of stuff for us.
@@ -49,9 +50,17 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 
 **Install needed python packages from within Canopy:** 
 * If you start `Canopy` at least one window pops open. One of them contains a couple of buttons, one of which reads 'Package Manager'. Click on it!
-* 
+* You will see that tons of packages are already installed. Some are missing. Look for them and click on 'Install'.
+   * opencv (any 2.4.9 version will do)
+   * pyqt
 
 **Install spimagine**
+Spimagine is a convenient and faaaast volume renderer for python. It also allows you to visualize 3d-rendered objects (given as meshes). BobSeg uses it to output results of the 3d(+t) pipelines.
+* Go to Martin Weigert's GibHub page for [spimagine](https://github.com/maweigert/spimagine).
+* There are installation instructions on that page, but you might just do this:
+   * Open a terminal.
+   * Past `pip install git+https://github.com/maweigert/spimagine@develop` and go for it!
+      * This is the development branch of Spimagine that will give you the latest features.
 
-
-
+At that point you are done!
+Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
