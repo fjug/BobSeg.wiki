@@ -50,6 +50,11 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 * brew install clinfo
 * brew install python
 * pip install ipython
+* pip install jupyter
+* pip install numpy
+* pip install scipy
+* pip install matplotlib
+* pip install scikit-image
 * brew install pyqt5 --with-python --without-python3
 * brew install opencv
 
