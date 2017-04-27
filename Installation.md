@@ -46,6 +46,17 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
 ## Step 4 - Install python and friends
 _Note:_ there is NO reason to use Canopy instead of python installed via brew or macports (or in any other way). Still I explained how to use Canopy somewhere below... my suggestion still is to use hombrew to install python and its packages.
 
+* brew tap homebrew/science
+* brew install clinfo
+* brew install python
+* pip install ipython
+* brew install pyqt5 --with-python --without-python3
+* brew install opencv
+
+* which python
+* cd
+* vim .bash_profile
+
 ### 4.1 SUGGESTED WAY: installing python and friends via homebrew
    * missing for now
 
