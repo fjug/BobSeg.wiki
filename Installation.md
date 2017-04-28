@@ -112,4 +112,4 @@ Spimagine is a convenient and faaaast volume renderer for python. It also allows
 At that point you are **done!**
 Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
 
-In order to use BobSeg, look out for the wiki page describing that!
+In order to use BobSeg, click on 'Manual' in the sidebar!
