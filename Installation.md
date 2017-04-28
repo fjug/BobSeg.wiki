@@ -47,21 +47,36 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
 _Note:_ there is NO reason to use Canopy instead of python installed via brew or macports (or in any other way). Still I explained how to use Canopy somewhere below... my suggestion still is to use hombrew to install python and its packages.
 
 ### 4.1 SUGGESTED WAY: installing python and friends via homebrew
-* brew tap homebrew/science
-* brew install clinfo
-* brew install python
-* pip install ipython
-* pip install jupyter
-* pip install numpy
-* pip install scipy
-* pip install matplotlib
-* pip install scikit-image
-* brew install pyqt5 --with-python --without-python3
-* brew install opencv
+The following sequence of commands might work. If they do for you, please let me know so I can make the last sentence more definitive. (And in case it does not just work it would be great to know what the problem was for you... thanks!)
+```
+brew tap homebrew/science
+brew install clinfo
+brew install python
 
-* which python
-* cd
-* vim .bash_profile
+pip install ipython
+pip install jupyter
+pip install numpy
+pip install scipy
+pip install matplotlib
+pip install scikit-image
+
+brew install pyqt5 --with-python --without-python3
+brew install opencv
+```
+
+Now you must make sure that the python we just installed via `brew` is the one you would use by default.
+Type `which python` in **a newly opened terminal window**.
+In case it says '/usr/local/bin/python' you are done -- this is the python we installed above.
+Otherwise you'll need to edit a file called '.bash_profile' located in your home directory.
+```
+cd
+nano .bash_profile
+```
+The first line just makes sure you are in your home directory. The second one opens the file or creates one of you do not already have it. Add the following line to it or edit the line that starts like the one below:
+```
+export PATH='/usr/local/bin:$PATH'
+```
+Every time you open a new terminal window this file will be executed and the terminal will know where to look for programs first. Close your terminal and reopen it. Now try `which python` again and it should find the right one. Yay!
 
 ### 4.2 ALTERNATIVE: installing Canopy for you python stuff
    * go to [this page](https://store.enthought.com/accounts/login/?next=/licenses/academic/request/) and create an academic account.
@@ -82,11 +97,8 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
          * scikits-image
 
 ### 4.3 Install additional python packages via pip (works independent of you using homebrew or Canopy above)
-**Tifffile**
-* open a terminal and execute `pip install tifffile`.
-
-**PyMaxflow**
-* open a terminal and execute `pip install pymaxflow`.
+**Tifffile**: `pip install tifffile`
+**PyMaxflow**: `pip install pymaxflow`
 
 ### 4.4 Install spimagine
 Spimagine is a convenient and faaaast volume renderer for python. It also allows you to visualize 3d-rendered objects (given as meshes). BobSeg uses it to output results of the 3d(+t) pipelines.
@@ -98,3 +110,5 @@ Spimagine is a convenient and faaaast volume renderer for python. It also allows
 
 At that point you are **done!**
 Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
+
+In order to use BobSeg, look out for the wiki page describing that!
