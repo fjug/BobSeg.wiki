@@ -46,6 +46,7 @@ _Hint:_ Steps 1-3 are also explained [here](https://www.moncefbelyamani.com/how-
 ## Step 4 - Install python and friends
 _Note:_ there is NO reason to use Canopy instead of python installed via brew or macports (or in any other way). Still I explained how to use Canopy somewhere below... my suggestion still is to use hombrew to install python and its packages.
 
+### 4.1 SUGGESTED WAY: installing python and friends via homebrew
 * brew tap homebrew/science
 * brew install clinfo
 * brew install python
@@ -61,9 +62,6 @@ _Note:_ there is NO reason to use Canopy instead of python installed via brew or
 * which python
 * cd
 * vim .bash_profile
-
-### 4.1 SUGGESTED WAY: installing python and friends via homebrew
-   * missing for now
 
 ### 4.2 ALTERNATIVE: installing Canopy for you python stuff
    * go to [this page](https://store.enthought.com/accounts/login/?next=/licenses/academic/request/) and create an academic account.
