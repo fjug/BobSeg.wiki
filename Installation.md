@@ -108,6 +108,7 @@ Spimagine is a convenient and faaaast volume renderer for python. It also allows
    * Cut and paste `pip install git+https://github.com/maweigert/spimagine@develop` into it and hit enter!
       * _Note:_ This is the development branch of Spimagine that will give you the latest features.
 
+## 5 You are done!
 At that point you are **done!**
 Any trouble? Instructions broken? This happens from time to time... contact me (Florian Jug)!
 
